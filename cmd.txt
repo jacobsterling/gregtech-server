@@ -1,0 +1,8 @@
+su - minecraft
+
+cd ~/minecraft-server
+
+screen -S minecraft (if running)
+
+.startserver/sh
+

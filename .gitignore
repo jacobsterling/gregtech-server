@@ -1,0 +1,35 @@
+# World and player data
+World/
+world/
+*.dat
+*.dat_old
+usercache.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+
+# Logs
+logs/
+crash-reports/
+
+# Backups
+backups/
+
+# JourneyMap data
+journeymap/
+
+# Server utilities data
+serverutilities/
+
+# Local configuration (keep server.properties template but ignore local changes)
+# Uncomment if you want to ignore local server.properties changes:
+# server.properties
+
+# EULA (each user must accept their own)
+eula.txt
+
+# Temporary files
+*.log
+*.tmp
+*.lock
