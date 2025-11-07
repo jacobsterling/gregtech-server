@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(git remote add:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: GregTech New Horizons 2.8.1 server\n\nAdded complete server configuration including:\n- Forge 1.7.10 server files\n- All mods and configs for GT:NH 2.8.1\n- Startup scripts for both Windows and Linux\n- Server properties and configuration files\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
