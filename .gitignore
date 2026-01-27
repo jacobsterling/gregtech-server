@@ -1,6 +1,5 @@
 # World and player data
-World/
-world/
+# We version the world save in this repo, so do NOT ignore World/ here.
 *.dat
 *.dat_old
 usercache.json
@@ -8,6 +7,20 @@ banned-ips.json
 banned-players.json
 ops.json
 whitelist.json
+node_modules/
+
+# Minecraft runtime blobs (keep the repo small; world/config should be the source of truth)
+cache/
+libraries/
+versions/
+mods/
+extensions/
+*.jar
+*.gz
+
+# Volatile world lock file
+World/session.lock
+world/session.lock
 
 # Logs
 logs/

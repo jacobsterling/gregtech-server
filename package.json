@@ -1,0 +1,15 @@
+{
+  "name": "gregtech-server",
+  "version": "1.0.0",
+  "description": "GregTech Minecraft Server with Geyser support",
+  "scripts": {
+    "server": "java -Xmx1024M -Xms1024M -jar server.jar nogui",
+    "geyser": "java -jar Geyser-Standalone.jar",
+    "start:all": "concurrently --names \"MC,GEYSER\" --prefix-colors \"blue,magenta\" \"yarn server\" \"yarn geyser\""
+  },
+  "keywords": ["minecraft", "gregtech", "geyser"],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
