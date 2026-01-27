@@ -18,6 +18,9 @@ extensions/
 *.jar
 *.gz
 
+# Duplicate nested server folder (keep root as the canonical layout)
+gregtech-server/
+
 # Volatile world lock file
 World/session.lock
 world/session.lock
@@ -36,8 +39,8 @@ journeymap/
 serverutilities/
 
 # Local configuration (keep server.properties template but ignore local changes)
-# Uncomment if you want to ignore local server.properties changes:
-# server.properties
+# Contains secrets (e.g., management-server-secret), so never commit this.
+server.properties
 
 # EULA (each user must accept their own)
 eula.txt
